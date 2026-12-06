@@ -13828,5 +13828,25 @@
     "start_date_local": "2026-11-26T07:07:38Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 20124.4,
+    "elevation_gain": 32.0,
+    "id": 21246946450,
+    "moving_time": 2445.0,
+    "start_date_local": "2026-12-06T10:22:25Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 6359.1,
+    "elevation_gain": 25.0,
+    "id": 21247183433,
+    "moving_time": 778.0,
+    "start_date_local": "2026-12-06T11:05:41Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
