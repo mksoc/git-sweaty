@@ -11709,6 +11709,15 @@
           "distance": 20482.8,
           "elevation_gain": 520.0,
           "moving_time": 5251.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            21455684297
+          ],
+          "count": 1,
+          "distance": 13509.1,
+          "elevation_gain": 261.9,
+          "moving_time": 2168.0
         }
       },
       "Run": {
@@ -12429,7 +12438,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T13:27:33.428920+00:00",
+  "generated_at": "2026-12-25T13:15:57.227652+00:00",
   "types": [
     "Run",
     "Ride",
